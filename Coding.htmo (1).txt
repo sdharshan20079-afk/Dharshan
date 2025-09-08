@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>dharashan.s- Resume</title>
+  <link rel="stylesheet" href="style.css"> <!-- Link to CSS -->
+</head>
+<body>
+  <div class="resume">
+    <!-- Left side -->
+    <div class="left">
+      <img src="photo.jpg" alt="Profile Photo" id="profilePhoto">
+      <h2 id="name">DHARSHAN.s</h2>
+      <p id="course">BCA</p>
+      <div class="contact">
+        <h3>Contact</h3>
+        <p id="email">📧 sdharshan20079@gmail.com</p>
+        <p id="age">🎂 Age: [Update Age]</p>
+        <p>📍 [Location not specified, please update]</p>
+      </div>
+    </div>
+
+    <!-- Right side -->
+    <div class="right">
+      <div class="section">
+        <h2>🎓 Education</h2>
+        <div class="info">
+          <p><strong>Undergraduate:</strong> <span id="education">BCA</span></p>
+          <p><strong>University:</strong> Bharathiar University</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>💼 Skills</h2>
+        <div class="info" id="skills">
+          <p>✔ HTML, CSS, JavaScript (Beginner)</p>
+          <p>✔ Problem Solving & Logical Thinking</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>⭐ Strengths</h2>
+        <div class="info" id="strengths">
+          <p>✔ Hardworking</p>
+          <p>✔ Quick Learner</p>
+          <p>✔ Team Player</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>&copy; <span id="year"></span> Dharshan.s| Resume</p>
+  </div>
+
+  <script src="script.js"></script> <!-- Link to JS -->
+</body>
+</html>
